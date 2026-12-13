@@ -1,0 +1,146 @@
+[
+ {
+  "order": 1,
+  "client": "وزارة الثقافة",
+  "text": "نجح فريق نخبة البوربوينت في تحويل المحتوى إلى عرض احترافي يعكس هوية الوزارة مع تنظيم بصري واضح وسرعة في التنفيذ، مما سهل تقديمه في الاجتماعات الرسمية.",
+  "highlight": "وفقنا بالتعامل معكم",
+  "rating": 5,
+  "card_image": "review-cards/01-ministry-of-culture.png",
+  "logo": "../01-client-logos/from-review-cards/01-ministry-of-culture.png"
+ },
+ {
+  "order": 2,
+  "client": "شركة سعيد محمد العمودي المحدودة",
+  "text": "اعتمدنا على نخبة البوربوينت في تنفيذ مجموعة متنوعة من الأعمال المتعددة للأقسام، بالنسبة لنا كل ما يهم كان وجود جهة واحدة تتولى هذه الأعمال بجودة ثابتة، وفر علينا الكثير من الوقت وسهل متابعة الأعمال بشكل مستمر.",
+  "highlight": "أشكر الأستاذة عواطف على صبرها بالتعامل مع ضغوط التسليمات السريعة.",
+  "rating": 5,
+  "card_image": "review-cards/02-alamoudi.png",
+  "logo": "../01-client-logos/from-review-cards/02-alamoudi.png"
+ },
+ {
+  "order": 3,
+  "client": "بارنز",
+  "text": "امتد التعاون بيننا في إعداد عدد من الخطط التسويقية والتقارير الدورية على مدى فترة طويلة. ما يميز العمل هو فهم طبيعة المحتوى التسويقي وتحويله إلى عروض احترافية تساعد على إيصال النتائج بصورة واضحة ومنظمة.",
+  "highlight": "شكرًا لكم",
+  "rating": 5,
+  "card_image": "review-cards/03-barns.png",
+  "logo": "../01-client-logos/from-review-cards/03-barns.png"
+ },
+ {
+  "order": 4,
+  "client": "وزارة الداخلية",
+  "text": "نثمن احترافية فريق نخبة البوربوينت والتزامهم العالي طوال فترة التعاون. كانت تجربة مريحة عكست خبرة واضحة واهتمامًا بالتفاصيل، وهو ما نبحث عنه دائمًا في شركاء العمل.",
+  "highlight": "",
+  "rating": 5,
+  "card_image": "review-cards/04-ministry-of-interior.png",
+  "logo": "../01-client-logos/from-review-cards/04-ministry-of-interior.png"
+ },
+ {
+  "order": 5,
+  "client": "المديرية العامة للسجون",
+  "text": "كل الشكر لفريق نخبة البوربوينت على حسن التعاون وسرعة الاستجابة. لمسنا خلال العمل التزامًا وجودة ثابتة، ونتطلع إلى فرص تعاون قادمة بإذن الله.",
+  "highlight": "",
+  "rating": 5,
+  "card_image": "review-cards/05-prisons.png",
+  "logo": "../01-client-logos/from-review-cards/05-prisons.png"
+ },
+ {
+  "order": 6,
+  "client": "تجمع جدة الصحي",
+  "text": "كان التعاون يشمل احتياجات متعددة، من التقارير الإدارية والعروض التقديمية إلى المواد التعريفية والفيديوهات الخاصة بالمؤتمرات والفعاليات. ما لمسناه هو المرونة في التعامل مع اختلاف المشاريع، مع المحافظة على جودة التنفيذ وسرعة الإنجاز.",
+  "highlight": "مرونتهم بالتعامل جعلت الجميع سعيدًا بالنتائج",
+  "rating": 5,
+  "card_image": "review-cards/06-jeddah-health-cluster.png",
+  "logo": "../01-client-logos/from-review-cards/06-jeddah-health-cluster.png"
+ },
+ {
+  "order": 7,
+  "client": "الهيئة العامة للعناية بشؤون المسجد الحرام والمسجد النبوي",
+  "text": "تم تصميم قوالب عرض احترافية بما يتوافق مع الهوية البصرية للجهة، وجدنا في فريق نخبة البوربوينت شريكًا يعتمد عليه، يلتزم بالجودة ويهتم بالتفاصيل، وهو ما جعل تجربة العمل أكثر سلاسة.",
+  "highlight": "كل الشكر لهم على احترافيتهم.",
+  "rating": 5,
+  "card_image": "review-cards/07-haramain.png",
+  "logo": "../01-client-logos/from-review-cards/07-haramain.png"
+ },
+ {
+  "order": 8,
+  "client": "وزارة الطاقة",
+  "text": "كان التعامل سلسًا منذ البداية، ولمسنا اهتمامًا حقيقيًا بالتفاصيل وجودة المخرجات.",
+  "highlight": "تجربة نعتز بها، وكل الشكر لفريق العمل.",
+  "rating": 5,
+  "card_image": "review-cards/08-ministry-of-energy.png",
+  "logo": "../01-client-logos/from-review-cards/08-ministry-of-energy.png"
+ },
+ {
+  "order": 9,
+  "client": "بنك الرياض",
+  "text": "نقدر احترافية الفريق ومرونتهم في التعامل مع متطلبات العمل، إضافة إلى التزامهم بالمواعيد وجودة التنفيذ.",
+  "highlight": "نتمنى لهم دوام التوفيق.",
+  "rating": 5,
+  "card_image": "review-cards/09-riyad-bank.png",
+  "logo": "../01-client-logos/from-review-cards/09-riyad-bank.png"
+ },
+ {
+  "order": 10,
+  "client": "الهيئة الملكية للجبيل وينبع",
+  "text": "التعامل مع نخبة البوربوينت منحنا الثقة بأن الأعمال ستنجز بالشكل الذي نتطلع إليه.",
+  "highlight": "نشكرهم على التزامهم واحترافيتهم طوال فترة العمل.",
+  "rating": 5,
+  "card_image": "review-cards/10-royal-commission-jubail-yanbu.png",
+  "logo": "../01-client-logos/from-review-cards/10-royal-commission-jubail-yanbu.png"
+ },
+ {
+  "order": 11,
+  "client": "صندوق التنمية الزراعية",
+  "text": "سعدنا بالتعامل مع فريق يحرص على فهم الاحتياج قبل التنفيذ، ويقدم أعماله باحترافية والتزام واضح. تجربة موفقة بكل تفاصيلها،",
+  "highlight": "ونشكرهم على ما قدموه.",
+  "rating": 5,
+  "card_image": "review-cards/11-agricultural-development-fund.png",
+  "logo": "../01-client-logos/from-review-cards/11-agricultural-development-fund.png"
+ },
+ {
+  "order": 12,
+  "client": "جهة رقم 12 (الاسم غير واضح من الشعار)",
+  "text": "سعدنا بالتعامل مع فريق يمتلك حسًّا احترافيًا في إدارة العمل، ويحرص على تقديم نتائج تليق بتوقعات العميل.",
+  "highlight": "تجربة ناجحة بكل تفاصيلها.",
+  "rating": 5,
+  "card_image": "review-cards/12-client-12.png",
+  "logo": "../01-client-logos/from-review-cards/12-client-12.png"
+ },
+ {
+  "order": 13,
+  "client": "وزارة العدل",
+  "text": "نتقدم بالشكر لفريق نخبة البوربوينت على احترافيتهم ومرونتهم في التعامل. كان واضحًا منذ البداية حرصهم على تقديم عمل متقن، وهو ما جعل تجربة التعاون ناجحة ومثمرة.",
+  "highlight": "",
+  "rating": 5,
+  "card_image": "review-cards/13-ministry-of-justice.png",
+  "logo": "../01-client-logos/from-review-cards/13-ministry-of-justice.png"
+ },
+ {
+  "order": 14,
+  "client": "جود الإسكان",
+  "text": "نشكر فريق نخبة البوربوينت على اهتمامهم بالتفاصيل وسهولة التواصل طوال فترة العمل. سعدنا بهذه التجربة، ونتمنى لهم مزيدًا من التميز والنجاح.",
+  "highlight": "",
+  "rating": 5,
+  "card_image": "review-cards/14-jood-eskan.png",
+  "logo": "../01-client-logos/from-review-cards/14-jood-eskan.png"
+ },
+ {
+  "order": 15,
+  "client": "ترميم للتنمية",
+  "text": "وجدنا في نخبة البوربوينت شريكًا يقدر أهمية الجودة والالتزام، ويحرص على تقديم أفضل ما لديه في كل مرحلة. كل التقدير للفريق على احترافيتهم العالية.",
+  "highlight": "",
+  "rating": 5,
+  "card_image": "review-cards/15-tarmeem.png",
+  "logo": "../01-client-logos/from-review-cards/15-tarmeem.png"
+ },
+ {
+  "order": 16,
+  "client": "العالمية للصناعات البحرية",
+  "text": "عندما تجد فريقًا يجمع بين الالتزام والمرونة وسهولة التواصل، تصبح تجربة العمل أكثر نجاحًا. نشكر نخبة البوربوينت على احترافيتهم، ونتطلع إلى تعاون جديد في المستقبل.",
+  "highlight": "",
+  "rating": 5,
+  "card_image": "review-cards/16-international-maritime-industries.png",
+  "logo": "../01-client-logos/from-review-cards/16-international-maritime-industries.png"
+ }
+]
