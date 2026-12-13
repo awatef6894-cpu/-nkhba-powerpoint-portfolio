@@ -1,0 +1,47 @@
+/* نخبة البوربوينت — brand tokens (same values as the live landing page) */
+:root {
+  --ivory: #f0e5d4;
+  --sand: #e4bd86;
+  --green-light: #4a927f;
+  --green-mid: #2e6e5e;
+  --green-deep: #11493c;
+  --orange: #f68616;
+  --orange-deep: #864a0e;
+
+  --bg-ivory: #f8f3ec;
+  --text-primary: var(--green-deep);
+  --text-muted: #4d5a55;       /* 7.2:1 on white */
+  --red: #b42318;              /* warnings / ✕ marks — 6.6:1 on white */
+  --red-soft: rgba(180, 35, 24, 0.07);
+
+  /* gradients — right (reading start) is green, left is orange */
+  --grad-brand: linear-gradient(to left, #11493c 0%, #2e6e5e 38%, #c46b12 100%);         /* large buttons, white text ≥3:1 */
+  --grad-brand-strong: linear-gradient(to left, #11493c 0%, #2e6e5e 38%, #a95b0f 100%);  /* small text on gradient ≥4.5:1 */
+  --grad-text: linear-gradient(to left, #11493c 0%, #2e6e5e 40%, #be6812 100%);
+  --grad-orb: linear-gradient(145deg, #4a927f 0%, #11493c 52%, #e07a15 100%);
+  --grad-line: linear-gradient(to left, #4a927f, #11493c 45%, #f68616);
+  --grad-border: linear-gradient(135deg, rgba(74, 146, 127, 0.9), rgba(255, 255, 255, 0.6) 45%, rgba(246, 134, 22, 0.85));
+
+  /* glass surfaces */
+  --glass-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.56));
+  --glass-bg-strong: linear-gradient(145deg, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.74));
+  --glass-edge: rgba(255, 255, 255, 0.9);
+  --shadow-glass: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 0 0 1px rgba(17, 73, 60, 0.06), 0 14px 34px -16px rgba(17, 73, 60, 0.22);
+  --shadow-glass-strong: inset 0 1px 0 #fff, 0 0 0 1px rgba(17, 73, 60, 0.07), 0 30px 70px -30px rgba(17, 73, 60, 0.35), 0 10px 24px -14px rgba(246, 134, 22, 0.18);
+  --shadow-cta: 0 10px 24px -8px rgba(17, 73, 60, 0.45), 0 6px 18px -6px rgba(196, 107, 18, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+
+  --r-lg: 22px;
+  --r-md: 16px;
+  --r-sm: 12px;
+
+  --font: "Janna LT", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 240ms;
+  --t-enter: 650ms;
+
+  --gutter: 16px;
+  --text-max: 760px;
+  --mid-max: 900px;
+  --wide-max: 1120px;
+  --header-h: 64px;
+}
